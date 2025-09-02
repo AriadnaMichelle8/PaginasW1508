@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="Media/img/TS.ico" type="image/x-icon">
+    <title>La Showgirl</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            font-family:Georgia, 'Times New Roman', Times, serif;
+            color: #222;
+            background: linear-gradient(45deg, #ebc0d1, #e09aba, #f180b1, #ef5b8f);
+            background-size: 400% 400%;
+            animation: glitter 10s ease infinite;
+           
+        }
+
+        @keyframes glitter {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+
+        h1{
+            color:rgb(102, 21, 66);
+            text-align: center;
+            margin-top: 100px;
+            background: rgba(255, 255, 255, 0.7);
+            padding: 15px 30px;
+            border-radius: 20px;
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
+            display: inline-block;
+        }
+        p{
+            max-width: 800px;
+            margin: 20px auto;
+            line-height: 1.8;
+            font-size: 18px;
+            text-align: justify;
+            color: #1b1717;
+        }
+
+        h3{
+            text-align: center;
+            color: #810054;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            font-size: 20px;
+            line-height: 1.8;
+            
+        }
+
+         button{
+            color:rgb(130, 40, 7);
+            text-align: center;
+            letter-spacing: 1px;
+            font-weight: bold;
+            margin-top: 20px;
+            background: rgba(255, 255, 255, 0.7);
+            padding: 15px 30px;
+            border-radius: 20px;
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
+            display: inline-block;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s;
+            font-size: 15px;
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+        }
+        
+        .img-left, .img-right {
+        position: absolute;
+        width: 150px;
+        z-index: -1;
+        height: 150px;
+        object-fit: cover;
+        }
+
+        .img1 { top: 900px; left: 10px; }
+        .img2 { top: 1080px; left: 70px; }
+        .img3 { top: 1270px; left: 5px; }
+        .img4 { top: 1430px; left: 80px; }
+        .img5 { top: 1590px; left: 10px; }
+        .img6 { top: 900px; right: 10px; }
+        .img7 { top: 1060px; right: 70px; }
+        .img8 { top: 1200px; right: -5px; }
+        .img9 { top: 1360px; right: 70px; }
+        .img10 { top: 1480px; right: -5px; }
+        .img11 { top: 1630px; right: 50px; }
+
+        .hero{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .hero-img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .video-link{
+            margin:40px 0;
+        }
+        .video-link a{
+            text-decoration: none;
+            color: inherit;
+        }
+
+         section div{
+            margin-bottom: 40px;
+        }
+
+    </style>
+</head>
+<body>
+    <section>
+        <img src="Media/img/lol.jpg" alt="The Eras Tour" class="hero-img">
+
+    </section>
+    <section>
+        <div>
+            <h1>THE ERAS TOUR</h1>
+        </div>
+    </section>
+
+    <section>
+        <div>
+            <img src="Media/img/debut.png" alt="Era Debut" class="img-left img1">
+            <img src="Media/img/fearless.png" alt="Era Fearless"" class="img-left img2">
+            <img src="Media/img/SpeakNow.png" alt="Era Speak Now" class="img-left img3">
+            <img src="Media/img/red.png" alt="Era Red" class="img-left img4">
+            <img src="Media/img/1989.png" alt="Era 1989" class="img-left img5">
+            <p>
+                Cuando anunció <b>The Eras Tour</b>, nadie imaginó el fenómeno que iba a ser: 
+                una gira que resume toda su carrera, álbum por álbum, era por era. 
+                Es como un viaje en el tiempo con vestuarios, escenarios y setlists que hacen un repaso 
+                de más de 15 años de música. Y claro, también se convirtió en un evento cultural: 
+                boletos agotados en minutos, fans viajando de todo el mundo y hasta un concierto filmado para cines. 
+                La gira es tan masiva que rompió récords de recaudación y se volvió tema de conversación más allá de la música, 
+                mostrando el poder que Taylor tiene hoy en la industria. 
+                Como dicen los Swifties: no es solo un concierto, es una experiencia.
+            </p>
+             <img src="Media/img/Rep.png" alt="Era Reputation" class="img-right img6">
+             <img src="Media/img/LoverT.png" alt="Era Lover" class="img-right img7">
+             <img src="Media/img/Folklore.png" alt="Era Folklore" class="img-right img8">
+             <img src="Media/img/EvermoreT.png" alt="Era Evermore" class="img-right img9">
+             <img src="Media/img/midnights.png" alt="Era Midnights" class="img-right img10">
+             <img src="Media/img/ttpd.png" alt="Era The Tortured Poets Deparment" class="img-right img11">
+         </div>
+
+    </section>
+    <section class="video-link">
+        <a href="Media/img/theerastourvideo.mp4" target="_blank">
+            <h3>Trailer del The Eras Tour: </h3>
+            <img src="Media/img/concert.jpg" alt="Video de Taylor" width="600">
+        </a>
+    </section>
+    <section>
+        <div>
+            <a href="taylor.html" style="text-decoration: none;">
+            <button> Taylor Swift</button>
+            </a>
+            <a href="masters.html" style="text-decoration: none;">
+            <button> Masters y Actualización</button>
+        </a>
+        </div>
+    </section>
+</body>
+</html>

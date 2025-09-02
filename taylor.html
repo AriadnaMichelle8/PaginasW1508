@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="Media/img/TS.ico" type="image/x-icon">
+    <title>La Showgirl</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            font-family:Georgia, 'Times New Roman', Times, serif;
+            color: #222;
+            background: linear-gradient(45deg, #f7a982, #e7915f, #e87f33, #e2590a);
+            background-size: 400% 400%;
+            animation: glitter 10s ease infinite;
+           
+        }
+
+        @keyframes glitter {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+
+        h1{
+            color:rgb(167, 58, 7);
+            text-align: center;
+            margin-top: 100px;
+            background: rgba(255, 255, 255, 0.7);
+            padding: 15px 30px;
+            border-radius: 20px;
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
+            display: inline-block;
+        }
+        
+        p{ max-width: 800px; 
+           margin: 20px auto;
+           line-height: 1.8;
+           font-size: 18px;
+           text-align: justify;
+           color: #1b1717; 
+        }
+
+        .img{
+            position: absolute;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        button{
+            color:rgb(130, 40, 7);
+            text-align: center;
+            letter-spacing: 1px;
+            font-weight: bold;
+            margin-top: 20px;
+            background: rgba(255, 255, 255, 0.7);
+            padding: 15px 30px;
+            border-radius: 20px;
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
+            display: inline-block;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s;
+            font-size: 15px;
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+           
+        }
+        .hero{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .hero-img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .hero-img1{
+            width: 30%;
+            height: 30%;
+            object-fit: cover;
+        }
+
+        .img-left, .img-right {
+        position: absolute;
+        width: 170px;
+        z-index: -1;
+        height: 150px;
+        object-fit: cover;
+        }
+
+        .img1 { top: 900px; left: 10px; }
+        .img2 { top: 1080px; left: 50px; }
+        .img3 { top: 900px; right: 10px; }
+        .img4 { top: 1080px; right: 30px; }
+
+        section div{
+            margin-bottom: 40px;
+        }
+    </style>
+</head>
+<body>
+    <section>
+        <img src="Media/img/global.jpg" alt="El mundo de Taylor" class="hero-img">
+    </section>
+
+    <section>
+        <div>
+            <h1>TAYLOR SWIFT</h1>
+        </div>
+    </section>
+    <section>
+        <div>
+            <img src="Media/img/karma.png" alt="Karma" class="img-left img1">
+            <img src="Media/img/wtf.png" alt="mirrorball" class="img-left img2">
+            <p>
+                <b>Taylor Alison Swift</b> nació en 1989 en Pensilvania, EE. UU., y desde niña mostró pasión por la música. 
+                Con apenas 14 años ya estaba en Nashville persiguiendo el sueño del country, y muy pronto se convirtió 
+                en una de las cantautoras más jóvenes en firmar un contrato discográfico. Su primer álbum, Taylor Swift (2006), 
+                la catapultó en el country, pero ella no se quedó ahí: cada etapa de su carrera ha mostrado una nueva faceta, 
+                pasando por el pop, el folk e incluso sonidos alternativos. Lo curioso es que no solo ha cambiado de estilo, 
+                también ha creado auténticas "eras" que sus fans siguen con devoción. Taylor no solo canta, cuenta historias de su vida en canciones y 
+                eso la ha hecho conectar con millones alrededor del mundo.
+            </p>
+            <img src="Media/img/pingui.png" alt="Era pingui" class="img-right img3">
+            <img src="Media/img/mirrorball.png" alt="Face wtf" class="img-right img4">
+        </div>
+    </section>
+    <section>
+        <div>
+            <h3>Para saber más sobre nuestra chica dorada ir a los siguientes enlaces: </h3>
+        </div>
+    </section>
+    <section>
+        <div>
+            <a href="theerastour.html" style="text-decoration: none;">
+            <button> The Eras Tour</button>
+            </a>
+            <a href="masters.html" style="text-decoration: none;">
+            <button> Masters y Actualización</button>
+            </a>
+        </div>
+    </section>
+    <section>
+        <img src="Media/img/fuck.jpg" alt="TayTay" class="hero-img1">
+    </section>
+</body>
+</html>
